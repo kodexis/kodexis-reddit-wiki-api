@@ -1,0 +1,3 @@
+Copyright (c) Kodexis
+
+See the repository terms and Kodexis API terms for applicable usage conditions.
